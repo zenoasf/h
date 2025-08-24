@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Kebabman Roblox Join</title>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const placeId = params.get("placeId");
+    const jobId = params.get("jobId");
+
+    if (placeId && jobId) {
+      window.location.href = `roblox://placeId=${placeId}&gameInstanceId=${jobId}`;
+    } else {
+      document.body.innerHTML = "<h2>❌ Invalid join link! (placeId or jobId missing)</h2>";
+    }
+  </script>
+</head>
+<body>
+  <h2>Joining Roblox server...</h2>
+</body>
+</html>
